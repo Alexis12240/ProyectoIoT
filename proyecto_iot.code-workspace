@@ -1,0 +1,11 @@
+{
+	"folders": [
+		{
+			"path": "."
+		}
+	],
+	"settings": {
+		// Esta línea es la clave: le dice a Python dónde encontrar los módulos.
+		"python.analysis.extraPaths": ["."]
+	}
+}
